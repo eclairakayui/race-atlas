@@ -1,0 +1,1195 @@
+{
+  "years": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "groups": [
+    {
+      "raceId": "os-ae-burj",
+      "starts": [
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-ae-derby",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2023,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-ae-gold",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-ae-mahab",
+      "starts": [
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-ae-mile",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2023,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-ae-quoz",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-ae-shaheen",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2023,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2024,
+          "affiliation": "local"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-ae-sheema",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2023,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-ae-turf",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2023,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-ae-world",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2023,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-au-all-aged",
+      "starts": [
+        {
+          "year": 2023,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-au-caulfield",
+      "starts": [
+        {
+          "year": 2023,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-au-cox",
+      "starts": [
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-au-doncaster",
+      "starts": [
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-au-golden-eagle",
+      "starts": [
+        {
+          "year": 2023,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-au-melbourne",
+      "starts": [
+        {
+          "year": 2023,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-au-qe",
+      "starts": [
+        {
+          "year": 2023,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-au-qe-flemington",
+      "starts": [
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-bh-international",
+      "starts": [
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-fr-arc",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2023,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-fr-deauville",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-fr-foret",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-fr-foy",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-fr-marois",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-fr-maurice",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-fr-moulin",
+      "starts": [
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-fr-niel",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-fr-orange",
+      "starts": [
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-fr-ornano",
+      "starts": [
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-fr-wildenstein",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-gb-city-york",
+      "starts": [
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-gb-jubilee",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-gb-july",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-gb-king-george",
+      "starts": [
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-gb-prince-wales",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-gb-sussex",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-gb-york",
+      "starts": [
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-hk-chater",
+      "starts": [
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-hk-cup",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2023,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-hk-international-mile",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2023,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-hk-international-sprint",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2023,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-hk-mile",
+      "starts": [
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-hk-qeii",
+      "starts": [
+        {
+          "year": 2023,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-hk-sprint",
+      "starts": [
+        {
+          "year": 2023,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-hk-vase",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2023,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-ie-irish-champion",
+      "starts": [
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-ie-kilternan",
+      "starts": [
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-kr-cup",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2023,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2024,
+          "affiliation": "local"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "local"
+        },
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-kr-sprint",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2023,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-qa-amir",
+      "starts": [
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-sa-1351",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2023,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-sa-cup",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2023,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-sa-derby",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2023,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2026,
+          "affiliation": "local"
+        }
+      ]
+    },
+    {
+      "raceId": "os-sa-neom",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-sa-red-sea",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2023,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-sa-riyadh",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2023,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "local"
+        },
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-us-alysheba",
+      "starts": [
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-us-bc-classic",
+      "starts": [
+        {
+          "year": 2023,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-us-bc-dirt-mile",
+      "starts": [
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-us-bc-distaff",
+      "starts": [
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-us-bc-fm-sprint",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2023,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-us-bc-fm-turf",
+      "starts": [
+        {
+          "year": 2023,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-us-bc-juvenile",
+      "starts": [
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-us-bc-juvenile-fillies",
+      "starts": [
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-us-bc-juvenile-fillies-turf",
+      "starts": [
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-us-bc-juvenile-turf",
+      "starts": [
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-us-bc-juvenile-turf-sprint",
+      "starts": [
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-us-bc-mile",
+      "starts": [
+        {
+          "year": 2023,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-us-bc-sprint",
+      "starts": [
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-us-bc-turf",
+      "starts": [
+        {
+          "year": 2023,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-us-bc-turf-sprint",
+      "starts": [
+        {
+          "year": 2023,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-us-churchill",
+      "starts": [
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-us-jc-gold",
+      "starts": [
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-us-kentucky",
+      "starts": [
+        {
+          "year": 2022,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2023,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2023,
+          "affiliation": "local"
+        },
+        {
+          "year": 2024,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2025,
+          "affiliation": "jra"
+        },
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-us-pacific",
+      "starts": [
+        {
+          "year": 2026,
+          "affiliation": "jra"
+        }
+      ]
+    },
+    {
+      "raceId": "os-us-santa",
+      "starts": [
+        {
+          "year": 2023,
+          "affiliation": "local"
+        }
+      ]
+    }
+  ]
+}
