@@ -1,0 +1,555 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Race Atlas Catalog",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "races", "editions", "routes", "connections"],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "schemaVersion": {
+      "const": 1
+    },
+    "races": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/race"
+      }
+    },
+    "editions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/edition"
+      }
+    },
+    "routes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/route"
+      }
+    },
+    "connections": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/connection"
+      }
+    },
+    "routeClassificationHolds": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["year", "raceId", "reason"],
+        "properties": {
+          "year": { "$ref": "#/$defs/year" },
+          "raceId": { "$ref": "#/$defs/id" },
+          "reason": { "$ref": "#/$defs/text" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "text": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "year": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9999
+    },
+    "positiveInteger": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "surface": {
+      "enum": ["turf", "dirt", "jump"]
+    },
+    "age": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["min"],
+      "properties": {
+        "min": {
+          "$ref": "#/$defs/positiveInteger"
+        },
+        "max": {
+          "$ref": "#/$defs/positiveInteger"
+        }
+      }
+    },
+    "sexes": {
+      "type": "array",
+      "items": {
+        "enum": ["female", "male", "gelding"]
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "sourceUrls": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https?://[^/?#\\s]+"
+      },
+      "uniqueItems": true
+    },
+    "unresolvedField": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["state"],
+      "properties": {
+        "state": {
+          "enum": ["pending", "unknown", "notApplicable"]
+        }
+      }
+    },
+    "textField": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["state", "value"],
+          "properties": {
+            "state": {
+              "const": "known"
+            },
+            "value": {
+              "$ref": "#/$defs/text"
+            }
+          }
+        },
+        {
+          "$ref": "#/$defs/unresolvedField"
+        }
+      ]
+    },
+    "race": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "shortName", "aliases", "organizer", "country"],
+      "properties": {
+        "overseas": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["localName", "selectionReason"],
+          "properties": {
+            "localName": { "$ref": "#/$defs/text" },
+            "selectionReason": { "$ref": "#/$defs/text" }
+          }
+        },
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "name": {
+          "$ref": "#/$defs/text"
+        },
+        "shortName": {
+          "$ref": "#/$defs/text"
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "uniqueItems": true
+        },
+        "formerNames": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "uniqueItems": true
+        },
+        "organizer": {
+          "enum": ["jra", "local", "overseas"]
+        },
+        "country": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$"
+        }
+      }
+    },
+    "edition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["raceId", "year", "date", "venue", "grade", "surface", "distanceMeters", "age", "sexes", "weight", "eligibility", "publicationStatus", "sourceUrls"],
+      "properties": {
+        "raceId": {
+          "$ref": "#/$defs/id"
+        },
+        "year": {
+          "$ref": "#/$defs/year"
+        },
+        "officialName": {
+          "$ref": "#/$defs/text"
+        },
+        "organizerName": { "$ref": "#/$defs/text" },
+        "localStakes": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["region"],
+          "properties": {
+            "region": { "enum": ["hokkaido", "iwate", "nankan", "kanazawa", "tokai", "hyogo", "kochi", "saga"] },
+            "exchange": { "$ref": "#/$defs/text" },
+            "firstPrizeYen": { "type": "integer", "minimum": 1 },
+            "series": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/text" } }
+          }
+        },
+        "date": {
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["state", "value"],
+              "properties": {
+                "state": {
+                  "const": "known"
+                },
+                "value": {
+                  "type": "string",
+                  "format": "date"
+                }
+              }
+            },
+            {
+              "$ref": "#/$defs/unresolvedField"
+            }
+          ]
+        },
+        "scheduledMonth": { "type": "integer", "minimum": 1, "maximum": 12 },
+        "meetingDates": {
+          "type": "object", "additionalProperties": false, "required": ["start", "end"],
+          "properties": { "start": { "type": "string", "format": "date" }, "end": { "type": "string", "format": "date" } }
+        },
+        "historicalReference": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["year", "sourceUrls"],
+          "properties": {
+            "year": { "$ref": "#/$defs/year" },
+            "month": { "type": "integer", "minimum": 1, "maximum": 12 },
+            "date": { "type": "string", "format": "date" },
+            "organizerName": { "$ref": "#/$defs/text" },
+            "venue": { "$ref": "#/$defs/text" },
+            "grade": { "$ref": "#/$defs/text" },
+            "surface": { "$ref": "#/$defs/surface" },
+            "distanceMeters": { "type": "integer", "minimum": 1 },
+            "age": { "$ref": "#/$defs/age" },
+            "sexes": {
+              "type": "array", "minItems": 1, "uniqueItems": true,
+              "items": { "enum": ["female", "male", "gelding"] }
+            },
+            "note": { "$ref": "#/$defs/text" },
+            "eligibility": { "$ref": "#/$defs/text" },
+            "exchange": { "$ref": "#/$defs/text" },
+            "weight": { "$ref": "#/$defs/text" },
+            "firstPrizeYen": { "type": "integer", "minimum": 1 },
+            "series": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/text" } },
+            "sourceUrls": { "$ref": "#/$defs/sourceUrls", "type": "array", "minItems": 1 }
+          }
+        },
+        "venue": {
+          "$ref": "#/$defs/textField"
+        },
+        "grade": {
+          "$ref": "#/$defs/textField"
+        },
+        "gradeReview": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["requestedGrade", "status"],
+          "properties": {
+            "requestedGrade": { "$ref": "#/$defs/text" },
+            "status": { "const": "pending" }
+          }
+        },
+        "gradeProvisional": { "type": "boolean" },
+        "gradeJurisdiction": { "enum": ["international", "domestic", "unconfirmed"] },
+        "distanceOrigin": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["label", "unit", "value", "basis"],
+          "properties": {
+            "label": { "$ref": "#/$defs/text" },
+            "unit": { "enum": ["m", "yd", "mi", "f"] },
+            "value": { "type": "number", "exclusiveMinimum": 0 },
+            "basis": { "enum": ["official", "converted"] }
+          }
+        },
+        "surface": {
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["state", "value"],
+              "properties": {
+                "state": {
+                  "const": "known"
+                },
+                "value": {
+                  "$ref": "#/$defs/surface"
+                }
+              }
+            },
+            {
+              "$ref": "#/$defs/unresolvedField"
+            }
+          ]
+        },
+        "distanceMeters": {
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["state", "value"],
+              "properties": {
+                "state": {
+                  "const": "known"
+                },
+                "value": {
+                  "$ref": "#/$defs/positiveInteger"
+                }
+              }
+            },
+            {
+              "$ref": "#/$defs/unresolvedField"
+            }
+          ]
+        },
+        "age": {
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["state", "value"],
+              "properties": {
+                "state": {
+                  "const": "known"
+                },
+                "value": {
+                  "$ref": "#/$defs/age"
+                }
+              }
+            },
+            {
+              "$ref": "#/$defs/unresolvedField"
+            }
+          ]
+        },
+        "sexes": {
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["state", "value"],
+              "properties": {
+                "state": {
+                  "const": "known"
+                },
+                "value": {
+                  "$ref": "#/$defs/sexes"
+                }
+              }
+            },
+            {
+              "$ref": "#/$defs/unresolvedField"
+            }
+          ]
+        },
+        "weight": {
+          "$ref": "#/$defs/textField"
+        },
+        "eligibility": {
+          "$ref": "#/$defs/textField"
+        },
+        "publicationStatus": {
+          "enum": ["pending", "provisional", "confirmed"]
+        },
+        "sourceUrls": {
+          "$ref": "#/$defs/sourceUrls"
+        }
+      }
+    },
+    "route": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "parentId", "criteria", "description", "memberships"],
+      "properties": {
+        "kind": { "enum": ["basic", "thematic"] },
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "name": {
+          "$ref": "#/$defs/text"
+        },
+        "parentId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "criteria": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["age", "sexes", "surface", "distanceCategory"],
+          "properties": {
+            "age": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/age"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sexes": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/sexes"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "surface": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/surface"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "distanceCategory": {
+              "anyOf": [
+                {
+                  "enum": ["sprint", "mile", "middle", "long"]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          }
+        },
+        "description": {
+          "$ref": "#/$defs/text"
+        },
+        "seriesStatus": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["year", "status", "reason", "sourceUrls"],
+            "properties": {
+              "year": { "$ref": "#/$defs/year" },
+              "status": { "enum": ["confirmed", "partial", "pending"] },
+              "reason": { "$ref": "#/$defs/text" },
+              "sourceUrls": { "$ref": "#/$defs/sourceUrls", "type": "array", "minItems": 1 }
+            }
+          }
+        },
+        "memberships": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["year", "raceId"],
+            "properties": {
+              "year": {
+                "$ref": "#/$defs/year"
+              },
+              "raceId": {
+                "$ref": "#/$defs/id"
+              },
+              "classification": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["standing", "method", "status", "reason", "sourceUrls", "role"],
+                "properties": {
+                  "standing": { "enum": ["primary", "secondary"] },
+                  "method": { "enum": ["automatic", "manual"] },
+                  "status": { "enum": ["confirmed", "provisional"] },
+                  "reason": { "$ref": "#/$defs/text" },
+                  "sourceUrls": { "$ref": "#/$defs/sourceUrls", "type": "array", "minItems": 1 },
+                  "sourceYear": { "$ref": "#/$defs/year" },
+                  "role": { "enum": ["participant", "prep", "target"] },
+                  "season": { "enum": ["spring", "summer", "autumn", "winter"] }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "connection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["fromRaceId", "toRaceId", "year", "routeId", "kind", "evidence", "sourceUrls", "verificationStatus"],
+      "properties": {
+        "fromRaceId": {
+          "$ref": "#/$defs/id"
+        },
+        "toRaceId": {
+          "$ref": "#/$defs/id"
+        },
+        "year": {
+          "$ref": "#/$defs/year"
+        },
+        "routeId": {
+          "$ref": "#/$defs/id"
+        },
+        "kind": {
+          "enum": ["officialTrial", "priorityEntry", "selectionReference", "majorRotation", "otherRotation", "routeSwitch", "overseasCampaign"]
+        },
+        "evidence": {
+          "$ref": "#/$defs/text"
+        },
+        "sourceUrls": {
+          "$ref": "#/$defs/sourceUrls"
+        },
+        "verificationStatus": {
+          "enum": ["unverified", "verified"]
+        },
+        "sourceYears": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/year" },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "entryConditions": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["scope", "details"],
+            "anyOf": [{ "required": ["maxFinish"] }, { "required": ["topEligible"] }],
+            "properties": {
+              "scope": { "enum": ["eligible", "local", "central"] },
+              "maxFinish": { "$ref": "#/$defs/positiveInteger" },
+              "topEligible": { "$ref": "#/$defs/positiveInteger" },
+              "details": { "$ref": "#/$defs/text" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

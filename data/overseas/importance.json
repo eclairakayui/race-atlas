@@ -1,0 +1,12 @@
+{
+  "raceOverrides": [
+    { "id": "os-fr-foy", "name": "フォワ賞" },
+    { "id": "os-fr-niel", "name": "ニエル賞" },
+    { "id": "os-au-golden-eagle", "name": "ゴールデンイーグル" },
+    { "id": "os-us-churchill", "name": "チャーチルダウンズステークス" }
+  ],
+  "seriesOverrides": [
+    { "idPrefix": "os-us-bc-", "name": "ブリーダーズカップ" }
+  ],
+  "partialHistoryYears": [2026]
+}

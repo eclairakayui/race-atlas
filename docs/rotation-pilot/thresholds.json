@@ -1,0 +1,26 @@
+[
+  {
+    "name": "両方向の分母あり・実績1件以上",
+    "minInstances": 1,
+    "minYears": 1,
+    "minPreviousShare": 0,
+    "minNextShare": 0,
+    "minConfirmation": 0
+  },
+  {
+    "name": "複数年度・両方向50%以上確認",
+    "minInstances": 2,
+    "minYears": 2,
+    "minPreviousShare": 0,
+    "minNextShare": 0,
+    "minConfirmation": 0.5
+  },
+  {
+    "name": "複数年度・両方向構成比10%以上",
+    "minInstances": 5,
+    "minYears": 2,
+    "minPreviousShare": 0.1,
+    "minNextShare": 0.1,
+    "minConfirmation": 0.8
+  }
+]

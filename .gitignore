@@ -1,0 +1,33 @@
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+.npm-cache/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.netrc
+.npmrc
+.npmrc.local
+.aws/
+.ssh/
+__pycache__/
+.venv/
+.jra-work/
+# Local QA screenshots and source/analysis inputs stay on disk.
+/artifacts/
+/docs/rotation-pilot/sources-and-matches.json
+/data/rotation/
+# Full collection inputs and review reports remain in the local workspace.
+/data/*
+!/data/overseas/
+/data/overseas/*
+!/data/overseas/importance.json
+/docs/*_REPORT.md
+/docs/ROUTE_REVIEW.md

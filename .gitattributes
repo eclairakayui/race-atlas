@@ -1,0 +1,2 @@
+# The publication approval digest is calculated from the JSON bytes.
+/release-data/*.json text eol=lf

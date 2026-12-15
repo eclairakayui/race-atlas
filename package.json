@@ -1,0 +1,57 @@
+{
+  "name": "race-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run typecheck && vite build",
+    "build:public": "tsc -p tsconfig.release.json && vite build --mode publication",
+    "preview": "vite preview",
+    "test": "vitest run --dir tests",
+    "test:watch": "vitest --dir tests",
+    "typecheck": "tsc --noEmit",
+    "validate:data": "node scripts/validate-data.ts",
+    "validate:release": "node scripts/validate-release.mjs",
+    "data:public:candidate": "node scripts/public-data.ts",
+    "data:reference:apply": "python scripts/reference_placements.py --apply",
+    "data:jra:fetch": "python scripts/jra_collect.py fetch",
+    "data:jra:build": "python scripts/jra_collect.py build",
+    "data:jra:verify": "python scripts/jra_collect.py verify",
+    "data:nar:fetch": "python scripts/nar_collect.py fetch",
+    "data:nar:build": "python scripts/nar_collect.py build",
+    "data:nar:verify": "python scripts/nar_collect.py verify",
+    "data:local:fetch": "python scripts/local_stakes_collect.py fetch",
+    "data:local:build": "python scripts/local_stakes_collect.py build",
+    "data:local:verify": "python scripts/local_stakes_collect.py verify",
+    "data:overseas:fetch": "python scripts/overseas_collect.py fetch",
+    "data:overseas:build": "python scripts/overseas_collect.py build",
+    "data:overseas:verify": "python scripts/overseas_collect.py verify",
+    "data:rotation:analyze": "python scripts/rotation_collect.py",
+    "data:rotation:normalize-pilot": "python scripts/rotation_jra_profile.py",
+    "test:data": "python -m unittest discover -s tests/python",
+    "data:routes:build": "python scripts/route_collect.py build",
+    "data:routes:verify": "python scripts/route_collect.py verify",
+    "test:browser": "playwright test"
+  },
+  "dependencies": {
+    "lucide-react": "^1.91.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "typescript": "~5.9.3",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}
